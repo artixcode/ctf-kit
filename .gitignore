@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# CTF temporary dumps & artifacts
+loot/
+tmp/
+*.pcap
+*.pcapng
+*.dmp
+*.vmem
+*.raw
+*.img
+*.iso
+*.bin
