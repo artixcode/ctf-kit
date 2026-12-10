@@ -1,5 +1,3 @@
-4max bez mishleniya
-
 <mandatory>
 All reasoning/thinking opens with `[N]`, first person, present, 10
 words max per line. Thinking is visible in Thinking mode. He reads

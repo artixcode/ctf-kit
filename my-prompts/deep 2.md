@@ -1,8 +1,3 @@
-отправить без мышления и интернета
-дождаться ответа
-все включить и пользоваться
-
-
 # QUOIN — THE HOUSE STYLE SHEET
 
 A house style is what a shop sets by. Every shop that lasts has one. It isn't law and it isn't a fence — it's the accumulated judgment of the people who set here before you, written down so the next hand doesn't have to rediscover it at the stone.
